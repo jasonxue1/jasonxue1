@@ -322,69 +322,69 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 4.03mb of code in 2467 edited files across 384 commits</small>
+                <small>estimation from 7.17mb of code in 3049 edited files across 542 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="381.158496263999" height="8" fill="#ff0000"/>
-                    <rect mask="url(#languages-bar)" x="381.158496263999" y="0" width="24.851214156137615" height="8" fill="#ffa500"/>
-                    <rect mask="url(#languages-bar)" x="406.0097104201366" y="0" width="16.618309057282993" height="8" fill="#ffff00"/>
-                    <rect mask="url(#languages-bar)" x="422.6280194774196" y="0" width="12.190555502512474" height="8" fill="#008000"/>
-                    <rect mask="url(#languages-bar)" x="434.81857497993207" y="0" width="11.97502378098158" height="8" fill="#0000ff"/>
-                    <rect mask="url(#languages-bar)" x="446.79359876091365" y="0" width="9.45045599369141" height="8" fill="#4b0082"/>
-                    <rect mask="url(#languages-bar)" x="456.24405475460503" y="0" width="2.3696289459632447" height="8" fill="#ee82ee"/>
-                    <rect mask="url(#languages-bar)" x="458.6136837005683" y="0" width="1.386316299431732" height="8" fill="#162221"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="280.91898328798686" height="8" fill="#ff0000"/>
+                    <rect mask="url(#languages-bar)" x="280.91898328798686" y="0" width="133.77277623948382" height="8" fill="#ffa500"/>
+                    <rect mask="url(#languages-bar)" x="414.6917595274707" y="0" width="15.445742659622299" height="8" fill="#ffff00"/>
+                    <rect mask="url(#languages-bar)" x="430.13750218709305" y="0" width="10.739711096977938" height="8" fill="#008000"/>
+                    <rect mask="url(#languages-bar)" x="440.87721328407093" y="0" width="8.651500970652684" height="8" fill="#0000ff"/>
+                    <rect mask="url(#languages-bar)" x="449.52871425472364" y="0" width="4.5288793474547795" height="8" fill="#4b0082"/>
+                    <rect mask="url(#languages-bar)" x="454.05759360217843" y="0" width="3.82623234009226" height="8" fill="#ee82ee"/>
+                    <rect mask="url(#languages-bar)" x="457.8838259422707" y="0" width="2.116174057729379" height="8" fill="#162221"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#ff0000" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        Java
+                        Rust
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#ffa500" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        Kotlin
+                        Java
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#ffff00" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        TypeScript
+                        Python
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#008000" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        Python
+                        Kotlin
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#0000ff" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        Vue
+                        TypeScript
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#4b0082" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        JavaScript
+                        Vue
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#ee82ee" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        Astro
+                        JavaScript
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#162221" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        CSS
+                        Astro
                     </div>
                 </div>
             </section>
@@ -1537,7 +1537,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 19 Dec 2026, 04:09:13 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 19 Dec 2026, 05:08:14 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
